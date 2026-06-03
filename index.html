@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping UI</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      padding:20px;
+    }
+
+    /* Section Box */
+    .section{
+      background:#ff6b4a;
+      border-radius:15px;
+      padding:15px;
+      margin-bottom:30px;
+    }
+
+    .section-header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      color:white;
+      margin-bottom:15px;
+    }
+
+    .section-header h2{
+      font-size:20px;
+    }
+
+    .arrow{
+      background:white;
+      color:#ff6b4a;
+      width:28px;
+      height:28px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:bold;
+      cursor:pointer;
+    }
+
+    /* Product Cards */
+    .product-container{
+      display:flex;
+      gap:15px;
+      overflow-x:auto;
+    }
+
+    .product-card{
+      min-width:160px;
+      background:white;
+      border-radius:10px;
+      padding:10px;
+      text-align:center;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .product-card img{
+      width:100%;
+      height:140px;
+      object-fit:contain;
+      border-radius:8px;
+    }
+
+    .product-title{
+      margin-top:8px;
+      font-size:14px;
+      color:#333;
+    }
+
+    .offer{
+      margin-top:5px;
+      font-weight:bold;
+      color:#000;
+    }
+
+    /* Brand Spotlight */
+    .brand-title{
+      font-size:22px;
+      margin-bottom:20px;
+      font-weight:bold;
+    }
+
+    .brand-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+      gap:20px;
+    }
+
+    .brand-card{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .brand-card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .brand-info{
+      background:#ffe600;
+      padding:10px;
+      text-align:center;
+    }
+
+    .brand-info h3{
+      font-size:16px;
+      margin-bottom:5px;
+    }
+
+    .brand-info p{
+      font-size:14px;
+      color:#333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Home Decor Section -->
+  <div class="section">
+
+    <div class="section-header">
+      <h2>Home Decor and Furnishing</h2>
+      <div class="arrow">➜</div>
+    </div>
+
+    <div class="product-container">
+
+      <div class="product-card">
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/760/1020/image/aed3d2450697e431.png?q=60" alt="">
+        <div class="product-title">Key Holders</div>
+        <div class="offer">Min 50% Off</div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61D4Z3yKPAL.jpg" alt="">
+        <div class="product-title">Key Holders</div>
+        <div class="offer">Min 50% Off</div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61D4Z3yKPAL.jpg" alt="">
+        <div class="product-title">Key Holders</div>
+        <div class="offer">Min 50% Off</div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61D4Z3yKPAL.jpg" alt="">
+        <div class="product-title">Key Holders</div>
+        <div class="offer">Min 50% Off</div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- Brand Spotlight -->
+  <div class="brand-title">Brand in Spotlight</div>
+
+  <div class="brand-grid">
+
+    <div class="brand-card">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f" alt="">
+      <div class="brand-info">
+        <h3>Min. 65% Off</h3>
+        <p>Men's Abros Shoes</p>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f" alt="">
+      <div class="brand-info">
+        <h3>Min. 65% Off</h3>
+        <p>Men's Abros Shoes</p>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <img src="https://rukminim2.flixcart.com/fk-p-flap/760/1020/image/aed3d2450697e431.png?q=60" alt="">
+      <div class="brand-info">
+        <h3>Min. 65% Off</h3>
+        <p>Men's Abros Shoes</p>
+      </div>
+    </div>
+<div>
+    <footer>
+        <nav id="footer-new-top">
+
+            <section
+                class="footer-top">
+            <div class="footer-top-left">
+                <p>
+                    Email: support@gmail.com
+                </p>
+            </div >
+    </footer>
+</div>
+  </div>
+  <footer style="background-color: #000; color: #fff; padding: 40px 0;">
+  <div style="display: flex; justify-content: space-around; flex-wrap: wrap; text-align: left; max-width: 1200px; margin: auto;">
+    
+    <div style="flex: 1; min-width: 220px; margin: 20px;">
+      <h3>About Us</h3>
+      <p>We bring you the best deals on home decor, footwear, and more. Quality products at unbeatable prices.</p>
+    </div>
+
+    <div style="flex: 1; min-width: 220px; margin: 20px;">
+      <h3>Customer Service</h3>
+      <ul style="list-style: none; padding: 0;">
+        <li><a href="#" style="color: #fff; text-decoration: none;">Help Center</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Returns</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Shipping Info</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Track Order</a></li>
+      </ul>
+    </div>
+
+    <div style="flex: 1; min-width: 220px; margin: 20px;">
+      <h3>Contact Us</h3>
+      <p>Email: support@flipkart.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Address: Mumbai, India</p>
+    </div>
+
+    <div style="flex: 1; min-width: 220px; margin: 20px;">
+      <h3>Follow Us</h3>
+      <ul style="list-style: none; padding: 0;">
+        <li><a href="#" style="color: #fff; text-decoration: none;">Facebook</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Instagram</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Twitter</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div style="text-align: center; margin-top: 30px; font-size: 14px; color: #aaa;">
+    <p>© 2026 Flipkart Clone. All rights reserved.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
+
+</body>
+</html> 
